@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D'ORO Pizzeria | دورو بيتزا على الحطب</title>
+<meta name="description" content="دورو بيتزا على الحطب: تصفح القائمة، أضف أصنافك للسلة وأرسل طلبك عبر واتساب. D'ORO wood-fired pizzeria in Saudi Arabia.">
+<meta property="og:title" content="D'ORO Pizzeria | دورو بيتزا على الحطب">
+<meta property="og:description" content="لأجل فن البيتزا. اطلب الآن عبر واتساب.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hd"><div class="w">
+<a href="#top" aria-label="D'ORO Pizzeria"><img class="lg" src="assets/img/logo-cream.png" alt="D'ORO Pizzeria wood fired" width="85" height="48"></a>
+<nav class="nv"><a href="#menu" data-i="nMenu"></a><a href="#best" data-i="nBest"></a><a href="#how" data-i="nHow"></a><a href="#visit" data-i="nVisit"></a></nav>
+<button class="ib" id="lang" aria-label="Language"></button>
+<button class="ib" id="cartBtn"><span data-i="cart"></span><span class="cnt" id="cnt">0</span></button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+<span class="em" style="inset-inline-start:12%;animation-delay:0s"></span><span class="em" style="inset-inline-start:28%;animation-delay:2s"></span><span class="em" style="inset-inline-start:46%;animation-delay:4s"></span><span class="em" style="inset-inline-start:63%;animation-delay:1s"></span><span class="em" style="inset-inline-start:80%;animation-delay:3s"></span>
+<div class="w">
+<div>
+<span class="eb">Wood Fired Pizzeria</span>
+<h1 data-i="h1"></h1>
+<p class="lead" data-i="lead"></p>
+<div class="cta"><a class="btn" href="#menu" data-i="orderNow"></a><a class="btn o" href="#best" data-i="mostOrdered"></a></div>
+<div class="facts"><div><b>12</b><span data-i="f1"></span></div><div><b>56</b><span data-i="f2"></span></div><div><b>1</b><span data-i="f3"></span></div></div>
+</div>
+<div class="plate"><div class="ring"></div><img class="pz" src="assets/img/pizzas/doro.webp" alt="Doro pizza" width="560" height="560"><div class="badge"><small data-i="sig"></small><span id="bdgName"></span></div></div>
+</div></section>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="s" id="best"><div class="w"><div class="feat">
+<img src="assets/img/dominica.jpg" alt="Dominica pizza" width="1000" height="1000">
+<div class="tx"><span class="eb" data-i="mostOrdered"></span><h2 id="domName"></h2><p id="domDesc"></p><div class="ft"><span class="pr big">68 <small data-i="sr"></small></span><span id="domAct" data-ctl="dominica"></span></div></div>
+</div></div></section>
+
+<div class="tabs" id="tabs"><div class="w" id="tabsIn"></div></div>
+<section class="s" id="menu" style="padding-top:20px"><div class="w" id="menuIn"></div></section>
+
+<section class="s alt" id="how"><div class="w">
+<div class="ttl"><span class="eb" data-i="nHow"></span><h2 data-i="howT"></h2></div>
+<div class="steps"><div class="st"><i>1</i><h3 data-i="s1t"></h3><p data-i="s1p"></p></div><div class="st"><i>2</i><h3 data-i="s2t"></h3><p data-i="s2p"></p></div><div class="st"><i>3</i><h3 data-i="s3t"></h3><p data-i="s3p"></p></div></div>
+</div></section>
+
+<section class="s" id="visit"><div class="w">
+<div class="ttl"><span class="eb" data-i="nVisit"></span><h2 data-i="visitT"></h2></div>
+<div class="info">
+<div class="ic"><b data-i="loc"></b><span data-i="locV"></span></div>
+<div class="ic"><b data-i="hrs"></b><span data-i="hrsV"></span></div>
+<div class="ic"><b data-i="soc"></b><a href="https://www.instagram.com/doropizzeria" target="_blank" rel="noopener">Instagram · @doropizzeria</a><a href="https://www.tiktok.com/@doropizzeria" target="_blank" rel="noopener">TikTok · @doropizzeria</a></div>
+</div></div></section>
+</main>
+
+<footer><div class="w"><img src="assets/img/logo-cream.png" alt="D'ORO Pizzeria wood fired" width="123" height="70"><small>© 2026 D'ORO Pizzeria</small></div></footer>
+
+<div class="bar" id="bar"><button id="barBtn"><span><b id="barN">0</b> <span data-i="items"></span></span><span id="barT"></span></button></div>
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-label="Cart">
+<div class="h"><h3 data-i="yourOrder"></h3><button class="ib" id="close" aria-label="Close">✕</button></div>
+<div class="b" id="lines"></div>
+<div class="f" id="ft">
+<div class="seg"><button id="tDel" class="on"></button><button id="tPick"></button></div>
+<label class="fld"><span data-i="name"></span><input id="fn" autocomplete="name"></label>
+<label class="fld"><span data-i="phone"></span><input id="fp" type="tel" inputmode="tel" autocomplete="tel"></label>
+<label class="fld" id="addrW"><span data-i="addr"></span><input id="fa" autocomplete="street-address"></label>
+<label class="fld"><span data-i="notes"></span><textarea id="fo"></textarea></label>
+<div class="tot"><span data-i="total"></span><span id="tot"></span></div>
+<small class="note" data-i="feeNote"></small>
+<button class="btn" id="send"></button>
+</div></aside>
+
+<script src="js/config.js"></script>
+<script src="js/menu-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

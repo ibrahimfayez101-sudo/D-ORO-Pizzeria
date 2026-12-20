@@ -1,0 +1,27 @@
+/* نصوص الواجهة بالعربية والإنجليزية */
+window.L = {ar:{
+  nMenu:"القائمة",nBest:"الأكثر طلبًا",nHow:"كيف تطلب",nVisit:"زورونا",cart:"السلة",
+  h1:"لأجل فن البيتزا",lead:"بيتزا على الحطب بعجينة طرية وفرن يشتعل، من القائمة إلى طاولتك. اختر، أضف، وأرسل طلبك عبر واتساب.",
+  orderNow:"اطلب الآن",mostOrdered:"الأكثر طلبًا",f1:"نوع بيتزا",f2:"ر.س أقل سعر بيتزا",f3:"خطوة واحدة للطلب",sig:"من أشهر الأصناف",sr:"ر.س",
+  howT:"من الشاشة إلى المائدة",s1t:"اختر",s1p:"تصفح القائمة وأضف ما تحب إلى السلة.",s2t:"أرسل",s2p:"عبّئ بياناتك وأرسل الطلب عبر واتساب.",s3t:"استلم",s3p:"نؤكد معك الطلب ويصلك ساخنًا أو تستلمه من المطعم.",
+  visitT:"موعدنا معك",loc:"الموقع",locV:"[العنوان والمدينة]",hrs:"ساعات العمل",hrsV:"[ساعات العمل]",soc:"تابعنا",
+  add:"أضف",items:"صنف",yourOrder:"طلبك",empty:"السلة فارغة. أضف بعض الأصناف اللذيذة!",delivery:"توصيل",pickup:"استلام",
+  name:"الاسم",phone:"رقم الجوال",addr:"العنوان",notes:"ملاحظات (اختياري)",total:"الإجمالي",feeNote:"الأسعار كما في القائمة. رسوم التوصيل إن وجدت نؤكدها عبر واتساب.",send:"إرسال الطلب عبر واتساب",
+  needName:"اكتب اسمك",needPhone:"اكتب رقم جوالك",needAddr:"اكتب عنوان التوصيل",viewCart:"عرض السلة",
+  cats:{sig:"الأشهر",classic:"الكلاسيكيات",know:"لأهل الذوق",sides:"المقبلات",pasta:"الباستا واللازانيا",sweet:"الحلى",drinks:"المشروبات",extras:"الصوصات والإضافات"},
+  catsEn:{sig:"Doro signatures",classic:"Classics",know:"If you know, you know",sides:"Side orders",pasta:"Pasta & Lasagna",sweet:"Sweet",drinks:"Drinks",extras:"Sauces & add-ons"},
+  best:"الأكثر طلبًا",dd:"مشروبات دورو",
+  msgHead:"طلب جديد من موقع D'ORO",msgItems:"الأصناف",msgTotal:"الإجمالي",msgType:"نوع الطلب",msgName:"الاسم",msgPhone:"الجوال",msgAddr:"العنوان",msgNotes:"ملاحظات",cur:"ر.س",lang:"EN"},
+  en:{
+  nMenu:"Menu",nBest:"Most ordered",nHow:"How to order",nVisit:"Visit us",cart:"Cart",
+  h1:"For the art of pizza",lead:"Wood-fired pizza with a soft crust and a blazing oven, from our menu to your table. Pick, add, and send your order on WhatsApp.",
+  orderNow:"Order now",mostOrdered:"Most ordered",f1:"Pizzas",f2:"SR lowest pizza price",f3:"Step to order",sig:"SIGNATURE",sr:"SR",
+  howT:"From screen to table",s1t:"Choose",s1p:"Browse the menu and add what you love to the cart.",s2t:"Send",s2p:"Fill in your details and send the order on WhatsApp.",s3t:"Enjoy",s3p:"We confirm your order and deliver it hot, or you pick it up.",
+  visitT:"See you soon",loc:"LOCATION",locV:"[Address and city]",hrs:"OPENING HOURS",hrsV:"[Opening hours]",soc:"FOLLOW US",
+  add:"Add",items:"items",yourOrder:"Your order",empty:"Your cart is empty. Add something delicious!",delivery:"Delivery",pickup:"Pickup",
+  name:"Name",phone:"Mobile number",addr:"Address",notes:"Notes (optional)",total:"Total",feeNote:"Prices as on the menu. Delivery fees, if any, are confirmed on WhatsApp.",send:"Send order on WhatsApp",
+  needName:"Enter your name",needPhone:"Enter your mobile number",needAddr:"Enter the delivery address",viewCart:"View cart",
+  cats:{sig:"Doro signatures",classic:"Classics",know:"If you know, you know",sides:"Side orders",pasta:"Pasta & Lasagna",sweet:"Sweet",drinks:"Drinks",extras:"Sauces & add-ons"},
+  catsEn:{sig:"الأشهر",classic:"الكلاسيكيات",know:"لأهل الذوق",sides:"المقبلات",pasta:"الباستا واللازانيا",sweet:"الحلى",drinks:"المشروبات",extras:"الصوصات والإضافات"},
+  best:"Most ordered",dd:"Doro drinks",
+  msgHead:"New order from the D'ORO website",msgItems:"Items",msgTotal:"Total",msgType:"Order type",msgName:"Name",msgPhone:"Mobile",msgAddr:"Address",msgNotes:"Notes",cur:"SR",lang:"عربي"}};
