@@ -27,7 +27,7 @@
   function ds(it) { return lang === "ar" ? it.ard : it.end; }
   function byId(id) { for (var i = 0; i < MENU.length; i++) if (MENU[i].id === id) return MENU[i]; }
   function qty(id) { return cart[id] || 0; }
-  function imgSrc(m) { return m.id === "dominica" ? "assets/img/dominica.jpg" : "assets/img/pizzas/" + m.img + ".webp"; }
+  function imgSrc(m) { return "assets/img/pizzas/" + m.img + ".webp"; }
   function count() { var n = 0; for (var k in cart) n += cart[k]; return n; }
   function total() { var s = 0; for (var k in cart) { var it = byId(k); if (it) s += it.price * cart[k]; } return s; }
   function setQ(id, n) {
